@@ -11,6 +11,32 @@ The project is developed as part of the Visual Communication and Data Storytelli
 
 The project combines R and Python for data collection, analysis and visualisation. The R-based contribution is documented in detail below, while additional Python-based analyses and visualisations are being developed by other team members.
 
+## Final Project Report
+
+- [Rendered HTML Report](report.html)
+- [Quarto Source Document](report.qmd)
+- [Markdown Report](Final_Project_Report.md)
+
+### Viewing the Report
+
+Download `report.html` from GitHub and open it in a
+web browser. The HTML report contains embedded
+visualisations and a clickable table of contents.
+
+### Rendering the Report
+
+With Quarto installed, run the following command
+from the repository root:
+
+```bash
+quarto render report.qmd
+```
+
+The report uses previously generated analytical
+outputs. The R and Python analyses can be reproduced
+separately using the scripts and instructions
+provided in this repository.
+
 ## Research Questions
 
 1. Which tenure groups face the highest housing-cost burden across Europe?
